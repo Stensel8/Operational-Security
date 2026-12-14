@@ -22,7 +22,7 @@ services:
     restart: unless-stopped
 
   otel-collector:
-    image: docker.io/otel/opentelemetry-collector-contrib:0.164.0@sha256:340c9ca6a36617084c6661bdc4f0fe92b7cda5a805d61673ec8db375fddc522b
+    image: docker.io/otel/opentelemetry-collector-contrib:0.167.0@sha256:f563e1c93442c64c14b6922c9ec92ef611b74af509987e17014e685d64f2b8d0
     container_name: operational-security-otelcol
     command: ["--config=/etc/otelcol-contrib/config.yaml"]
     # The collector's config.yaml reads these to authenticate to OpenObserve.
