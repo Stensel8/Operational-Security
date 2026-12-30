@@ -4,7 +4,7 @@
 # Collector, passwords from ./.env. Brought up by ../setup.sh.
 services:
   wazuh.manager:
-    image: docker.io/wazuh/wazuh-manager:4.14.9@sha256:dbb337727a6b6b17e24b1ccfe4c6e95fd983286ba0ccbf29d568144aa9527c6b
+    image: docker.io/wazuh/wazuh-manager:5.0.0@sha256:ae653083a01e0cd7c442e21e903e1f55184a331ef9269ecbbafee8866ad4c171
     hostname: wazuh.manager
     restart: always
     ulimits:
